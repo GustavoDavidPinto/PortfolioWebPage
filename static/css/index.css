@@ -32,6 +32,10 @@ header {
     flex-wrap: nowrap;
     display: flex;
     flex-direction: row;
+    position: relative;
+
+    font-size: clamp(1rem, 1vw, 2rem);
+
     justify-content: space-between;
     border: 2px solid white;
     border-radius: 20px;
@@ -52,57 +56,89 @@ main {
 
 .Logo {
     margin: 20px;
-    font-size: 20px;
+
 }
 
 .Navigation {
+    margin: 20px;
     display: flex;
     flex-direction: row;
-    font-size: 20px;
-    gap: 10px;
+
+    gap: 50px;
 }
 
 .Navigation a {
-    margin-right: 3vw;
+    padding: 2px;
     color: white;
     position: relative;
 }
 
-
-/* 
 .Navigation a::after {
     content: "";
     width: 0%;
-    height: 4px;
+    height: 2px;
     position: absolute;
     left: 0;
-    bottom: 0;
-    background-color: red;
+    bottom: 0px;
+    background-image: linear-gradient(to right, white, rgb(84, 240, 252));
     transition: 0.5s ease-in-out;
     border-radius: 10px;
+    box-shadow: 0px 0px 5px rgb(101, 234, 243);
 }
 
 .Navigation a:hover::after {
     width: 100%;
 }
- */
+
+.Navigation button {
+
+    transition: 0.5s ease;
+
+    cursor: pointer;
+    padding: 5px 15px;
+    color: white;
+    background-color: gray;
+    background: transparent;
+    box-shadow: inset 0 -2px 2px black, inset 0 2px 2px white;
+    backdrop-filter: blur(2px);
+
+    border: 2px;
+    border-radius: 20px;
+}
+
+
+.Navigation button:active {
+    transition: 0.5s ease;
+
+    box-shadow: inset 0 2px 2px white;
+}
 
 /* ----- Main ----- */
 
 .Bio {
-    background-color: rgb(255, 255, 255, 0.2);
-    backdrop-filter: blur(2px);
-    box-shadow: 0px 0px 5px #fdfdfd;
-    border: 2px solid white;
-    border-radius: 20px;
+    font-size: clamp(2rem, 2vw, 2rem);
+
+    border: 2px solid red;
     margin: 50px;
     padding: 20px;
     width: 50%;
-    font-size: 20px;
     color: white;
     text-shadow: 1px 1px 2px black;
+    flex-wrap: nowrap;
+    font-size: clamp(1.5rem, 1vw + 1rem, 1rem)
 }
 
+.Bio h1 {
+    color: white;
+
+}
+
+.Bio h1 i {
+    color: #00e5ff;
+    text-shadow: 1px 1px 1px black, 0px 0px 30px #097AC0;
+
+
+}
 
 
 /*
