@@ -18,6 +18,7 @@ html {
 }
 
 body {
+    position: relative;
     /* background: linear-gradient(#141e30, #243b55); */
     /* border: 2px solid rgb(255, 0, 0); */
     margin-left: 10vw;
@@ -28,6 +29,8 @@ body {
 
 
 header {
+    position: relative;
+
     color: white;
     flex-wrap: nowrap;
     display: flex;
@@ -79,7 +82,7 @@ main {
     left: 0;
     bottom: 0px;
     background-image: linear-gradient(to right, white, rgb(84, 240, 252));
-    transition: 0.5s ease-in-out;
+    transition: 0.3s ease-in-out;
     border-radius: 10px;
     box-shadow: 0px 0px 5px rgb(101, 234, 243);
 }
@@ -90,7 +93,7 @@ main {
 
 .Navigation button {
     font-size: clamp(1rem, 1vw, 2rem);
-    transition: 0.5s ease;
+    transition: 1s ease;
     cursor: pointer;
     padding: 5px 15px;
     color: white;
@@ -105,7 +108,6 @@ main {
 
 .Navigation button:active {
     transition: 0.5s ease;
-
     box-shadow: inset 0 2px 2px white;
 }
 
@@ -131,9 +133,18 @@ main {
     color: #00e5ff;
     text-shadow: 1px 1px 1px black, 0px 0px 30px #097AC0;
 
-
 }
 
+
+.SkillsBox {
+    width: 55%;
+    height: 5vw;
+    border: 2px solid yellow;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255, 0.2);
+    backdrop-filter: blur(2px);
+
+}
 
 /*
 footer {
@@ -142,3 +153,117 @@ footer {
     margin: 20px;
 
 } */
+
+
+.cenario {
+    width: 80vw;
+    height: 90vh;
+    border: 2px solid blue;
+    z-index: -1;
+    position: absolute;
+
+}
+
+.vagalume {
+    position: absolute;
+
+    width: 10px;
+    height: 10px;
+    background-color: #F8FCFD;
+    border-radius: 50%;
+
+    /* Brilho externo */
+    box-shadow: 0 0 5px 3px #308AA3, 0 0 10px 5px #3ba7c5, 0 0 10px 3px white;
+    animation: voar 12s infinite alternate ease-in-out,
+        piscar 3s infinite alternate ease-in-out;
+}
+
+/* Posições e tempos diferentes para cada vagalume */
+.vagalume:nth-child(1) {
+    top: 20%;
+    left: 15%;
+    animation-duration: 10s, 2.5s;
+}
+
+.vagalume:nth-child(2) {
+    top: 70%;
+    left: 30%;
+    animation-duration: 14s, 3.2s;
+    animation-delay: 1s;
+}
+
+.vagalume:nth-child(3) {
+    top: 40%;
+    left: 75%;
+    animation-duration: 11s, 2.8s;
+    animation-delay: 2s;
+}
+
+.vagalume:nth-child(4) {
+    top: 80%;
+    left: 80%;
+    animation-duration: 15s, 4s;
+    animation-delay: 0.5s;
+}
+
+.vagalume:nth-child(5) {
+    top: 30%;
+    left: 50%;
+    animation-duration: 13s, 3.5s;
+    animation-delay: 1.5s;
+}
+
+.vagalume:nth-child(6) {
+    bottom: 5%;
+    left: 5%;
+    animation-duration: 15s, 3.5s;
+    animation-delay: 1.5s;
+}
+
+.vagalume:nth-child(7) {
+    bottom: 10%;
+    left: 25%;
+    animation-duration: 10s, 2.5s;
+    animation-delay: 1.5s;
+}
+
+
+.vagalume:nth-child(8) {
+    bottom: 5%;
+    right: 10%;
+    animation-duration: 10s, 2.5s;
+    animation-delay: 1.5s;
+}
+
+
+/* Movimento orgânico */
+@keyframes voar {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    33% {
+        transform: translate(80px, -60px) scale(1.1);
+    }
+
+    66% {
+        transform: translate(-50px, -120px) scale(0.9);
+    }
+
+    100% {
+        transform: translate(40px, 30px) scale(1);
+    }
+}
+
+/* Efeito de acender e apagar */
+@keyframes piscar {
+
+    0%,
+    100% {
+        opacity: 0.1;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
